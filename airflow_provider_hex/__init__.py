@@ -1,4 +1,5 @@
 """Version information for the package."""
+
 import os
 import sys
 
@@ -25,9 +26,6 @@ def get_provider_info():
         "name": "Airflow Provider Hex",
         "description": "Airflow hooks and operators for Hex",
         "versions": [__version__],
-        "hook-class-names": [
-            "airflow_provider_hex.hooks.hex.HexHook",
-        ],
         "connection-types": [
             {
                 "hook-class-name": "airflow_provider_hex.hooks.hex.HexHook",

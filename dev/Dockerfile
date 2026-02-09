@@ -1,4 +1,4 @@
-ARG IMAGE_NAME="apache/airflow:2.3.3-python3.9"
+ARG IMAGE_NAME="apache/airflow:3.1.7-python3.12"
 FROM ${IMAGE_NAME}
 USER root
 COPY --chown=airflow:root airflow_provider_hex /home/airflow/airflow-provider-hex/airflow_provider_hex
