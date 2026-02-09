@@ -1,7 +1,7 @@
 from typing import Any, Dict, List, Optional
 
 from airflow.models import BaseOperator
-from airflow.models.dag import Context
+from airflow.sdk import Context
 
 from airflow_provider_hex.hooks.hex import HexHook
 from airflow_provider_hex.types import NotificationDetails

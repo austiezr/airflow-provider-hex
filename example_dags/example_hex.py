@@ -1,8 +1,8 @@
 from datetime import timedelta
 from typing import List
 
+import pendulum
 from airflow import DAG
-from airflow.utils.dates import days_ago
 
 from airflow_provider_hex.operators.hex import HexRunProjectOperator
 from airflow_provider_hex.types import NotificationDetails
@@ -12,7 +12,7 @@ PROJ_ID = "391a12e6-8085-4781-bfed-e6cffc2c8346"
 default_args = {
     "owner": "airflow",
     "depends_on_past": False,
-    "start_date": days_ago(1),
+    "start_date": pendulum.today().subtract(days=1),
     "email": ["airflow@example.com"],
     "email_on_failure": False,
     "email_on_retry": False,
